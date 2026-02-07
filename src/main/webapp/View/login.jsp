@@ -12,7 +12,7 @@ text-align:center;
 border: 2px solid;
 border-radius:10px; 
 width: 500px;
-height:200px;
+height:500px;
 padding: 50px;
 margin: 100px;
 background-color: #E0ffff;
